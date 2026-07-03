@@ -1,0 +1,19 @@
+2024-01-15 10:00:01 INFO  Request GET /api/users 200 45ms
+2024-01-15 10:00:03 INFO  Request GET /api/products 200 32ms
+2024-01-15 10:00:05 ERROR Database connection timeout after 30s
+2024-01-15 10:00:06 ERROR Database connection timeout after 30s
+2024-01-15 10:00:07 ERROR Database connection timeout after 30s
+2024-01-15 10:00:10 INFO  Request GET /api/health 200 12ms
+2024-01-15 10:01:00 WARNING High memory usage: 87% of available RAM
+2024-01-15 10:01:30 ERROR Failed to process payment for order #4521
+2024-01-15 10:02:00 CRITICAL Service auth-service is unreachable
+2024-01-15 10:02:01 ERROR Request POST /api/login 500 Internal Server Error
+2024-01-15 10:02:02 ERROR Request POST /api/login 500 Internal Server Error
+2024-01-15 10:02:03 ERROR Request POST /api/login 500 Internal Server Error
+2024-01-15 10:02:04 ERROR Request POST /api/login 500 Internal Server Error
+2024-01-15 10:02:05 ERROR Request POST /api/login 500 Internal Server Error
+2024-01-15 10:03:00 INFO  Cache cleared successfully
+2024-01-15 10:03:30 WARNING Disk usage at 91% on /dev/sda1
+2024-01-15 10:04:00 CRITICAL Out of memory — killing process django-app PID 4821
+2024-01-15 10:04:01 ERROR Application crashed — restart required
+2024-01-15 10:10:03 ERROR Request failed with 500

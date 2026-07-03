@@ -1,0 +1,7 @@
+[2026-05-16 07:50:58] [CRITICAL] Database connection timeout after 30s
+[2026-05-16 07:50:59] [CRITICAL] Service auth-service is unreachable
+[2026-05-16 07:51:01] [CRITICAL] Out of memory — killing process django-app PID 4821
+[2026-05-16 07:53:13] [WARNING] Request failed with 500
+[2026-05-16 07:58:55] [INFO] Command 'tree' not found
+[2026-05-16 07:59:30] [INFO] Unusual log message detected: 'what is the solution?'
+[2026-05-16 08:07:14] [INFO] Command 'tree' not found
